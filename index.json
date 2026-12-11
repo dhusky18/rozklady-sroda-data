@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-10-29T10:03:17Z",
+  "lastUpdated": "2026-12-11T19:42:53Z",
   "source": "https://autobusy.sroda.wlkp.pl/rozklad-jazdy/",
   "lines": [
     {
@@ -9,7 +9,7 @@
         "robocze"
       ],
       "file": "linia-1.json",
-      "lastScrapedAt": "2026-10-24T08:11:47Z"
+      "lastScrapedAt": "2026-12-11T19:42:53Z"
     },
     {
       "line": "2",
@@ -18,7 +18,7 @@
         "robocze"
       ],
       "file": "linia-2.json",
-      "lastScrapedAt": "2026-10-24T08:11:47Z"
+      "lastScrapedAt": "2026-12-11T19:42:53Z"
     },
     {
       "line": "4",
@@ -27,7 +27,7 @@
         "robocze"
       ],
       "file": "linia-4.json",
-      "lastScrapedAt": "2026-10-24T08:11:47Z"
+      "lastScrapedAt": "2026-12-11T19:42:53Z"
     },
     {
       "line": "5",
@@ -36,7 +36,7 @@
         "robocze"
       ],
       "file": "linia-5.json",
-      "lastScrapedAt": "2026-10-24T08:11:47Z"
+      "lastScrapedAt": "2026-12-11T19:42:53Z"
     },
     {
       "line": "6",
@@ -45,7 +45,7 @@
         "robocze"
       ],
       "file": "linia-6.json",
-      "lastScrapedAt": "2026-10-24T08:11:47Z"
+      "lastScrapedAt": "2026-12-11T19:42:53Z"
     },
     {
       "line": "7",
@@ -54,7 +54,7 @@
         "robocze"
       ],
       "file": "linia-7.json",
-      "lastScrapedAt": "2026-10-29T10:03:17Z"
+      "lastScrapedAt": "2026-12-11T19:42:53Z"
     },
     {
       "line": "8",
@@ -63,7 +63,7 @@
         "robocze"
       ],
       "file": "linia-8.json",
-      "lastScrapedAt": "2026-10-24T08:11:47Z"
+      "lastScrapedAt": "2026-12-11T19:42:53Z"
     },
     {
       "line": "10",
